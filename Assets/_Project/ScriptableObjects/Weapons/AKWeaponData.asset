@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 747010ad24b648f68de4bcec021bed78, type: 3}
+  m_Name: AKWeaponData
+  m_EditorClassIdentifier: Assembly-CSharp::_Project.Gameplay.Weapons.Data.WeaponData
+  weaponName: AK
+  damage: 30
+  fireRate: 8
+  range: 45
+  spreadAngle: 1.5
+  reloadTime: 3
+  magazineSize: 30
+  isAutomatic: 1
+  pelletCount: 1
+  weaponPrefab: {fileID: 8109014077263785434, guid: bc6d4f7aa6a2c24429a60b2385d293c4, type: 3}
+  projectilePrefab: {fileID: 633573759286859951, guid: 55ceaf4210dff8740866e98fa1365350, type: 3}
+  projectileSpeed: 45

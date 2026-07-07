@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 747010ad24b648f68de4bcec021bed78, type: 3}
+  m_Name: ShockerWeaponData
+  m_EditorClassIdentifier: Assembly-CSharp::_Project.Gameplay.Weapons.Data.WeaponData
+  weaponName: Shocker
+  damage: 0
+  fireRate: 1
+  range: 50
+  spreadAngle: 0
+  reloadTime: 5
+  magazineSize: 3
+  isAutomatic: 0
+  pelletCount: 1
+  weaponPrefab: {fileID: 4991343919273766075, guid: 4b7007fa79818594faa1d80cdd2620df, type: 3}
+  projectilePrefab: {fileID: 3557435675859286378, guid: 5d6324854be3d2541a47dba68afbfc67, type: 3}
+  projectileSpeed: 50
+  dotDamagePerSecond: 15
+  dotDuration: 5

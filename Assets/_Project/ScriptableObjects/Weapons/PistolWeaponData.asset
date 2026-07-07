@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 747010ad24b648f68de4bcec021bed78, type: 3}
+  m_Name: PistolWeaponData
+  m_EditorClassIdentifier: Assembly-CSharp::_Project.Gameplay.Weapons.Data.WeaponData
+  weaponName: Pistol
+  damage: 15
+  fireRate: 3
+  range: 15
+  spreadAngle: 0.5
+  reloadTime: 4
+  magazineSize: 10
+  isAutomatic: 0
+  pelletCount: 1
+  weaponPrefab: {fileID: 8107587272233610213, guid: d16492a64e8c901498af742c95a99979, type: 3}
+  projectilePrefab: {fileID: 3980850789459972117, guid: 6ff8c4fd12e684b42adbf3f77e41356d, type: 3}
+  projectileSpeed: 10
